@@ -1,6 +1,6 @@
 {
  "seed": false,
- "asof": "2026-12-02",
+ "asof": "2026-12-03",
  "instruments": [
   {
    "symbol": "BZ=F",
@@ -9,9 +9,9 @@
    "unit": "USD/bbl",
    "source": "EIA via FRED",
    "freq": "daily",
-   "price": 91.8,
-   "date": "2026-11-24",
-   "stale_days": 8,
+   "price": 98.28,
+   "date": "2026-12-01",
+   "stale_days": 2,
    "history": 900
   },
   {
@@ -21,9 +21,9 @@
    "unit": "USD/bbl",
    "source": "EIA via FRED",
    "freq": "daily",
-   "price": 82.24,
-   "date": "2026-11-24",
-   "stale_days": 8,
+   "price": 86.72,
+   "date": "2026-12-01",
+   "stale_days": 2,
    "history": 900
   },
   {
@@ -33,9 +33,9 @@
    "unit": "USD/MMBtu",
    "source": "EIA via FRED",
    "freq": "daily",
-   "price": 3.3,
-   "date": "2026-11-24",
-   "stale_days": 8,
+   "price": 3.14,
+   "date": "2026-12-01",
+   "stale_days": 2,
    "history": 900
   },
   {
@@ -47,7 +47,7 @@
    "freq": "daily",
    "price": 92.91,
    "date": "2026-11-23",
-   "stale_days": 9,
+   "stale_days": 10,
    "history": 900
   },
   {
@@ -57,10 +57,10 @@
    "unit": "USD",
    "source": "Coinbase",
    "freq": "daily",
-   "price": 59741.96,
-   "date": "2026-12-02",
+   "price": 54050.64,
+   "date": "2026-12-03",
    "stale_days": 0,
-   "history": 448
+   "history": 449
   },
   {
    "symbol": "ETH-USD",
@@ -69,10 +69,10 @@
    "unit": "USD",
    "source": "Coinbase",
    "freq": "daily",
-   "price": 1672.51,
-   "date": "2026-12-02",
+   "price": 1596.78,
+   "date": "2026-12-03",
    "stale_days": 0,
-   "history": 448
+   "history": 449
   },
   {
    "symbol": "SOL-USD",
@@ -81,10 +81,10 @@
    "unit": "USD",
    "source": "Coinbase",
    "freq": "daily",
-   "price": 72.14,
-   "date": "2026-12-02",
+   "price": 67.45,
+   "date": "2026-12-03",
    "stale_days": 0,
-   "history": 448
+   "history": 449
   },
   {
    "symbol": "VIX",
@@ -93,9 +93,9 @@
    "unit": "index",
    "source": "CBOE via FRED",
    "freq": "daily",
-   "price": 21.96,
-   "date": "2026-11-30",
-   "stale_days": 2,
+   "price": 18.38,
+   "date": "2026-12-02",
+   "stale_days": 1,
    "history": 900
   },
   {
@@ -105,8 +105,8 @@
    "unit": "%",
    "source": "Treasury via FRED",
    "freq": "daily",
-   "price": 4.93,
-   "date": "2026-11-30",
+   "price": 5.06,
+   "date": "2026-12-01",
    "stale_days": 2,
    "history": 900
   },
@@ -119,7 +119,7 @@
    "freq": "daily",
    "price": 123.9881,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 900
   },
   {
@@ -131,7 +131,7 @@
    "freq": "daily",
    "price": 1.0894,
    "date": "2026-11-23",
-   "stale_days": 9,
+   "stale_days": 10,
    "history": 900
   },
   {
@@ -143,7 +143,7 @@
    "freq": "monthly",
    "price": 14507.9736,
    "date": "2026-10-01",
-   "stale_days": 62,
+   "stale_days": 63,
    "history": 330
   },
   {
@@ -155,7 +155,7 @@
    "freq": "monthly",
    "price": 3060.8809,
    "date": "2026-10-01",
-   "stale_days": 62,
+   "stale_days": 63,
    "history": 418
   },
   {
@@ -167,7 +167,7 @@
    "freq": "monthly",
    "price": 15436.3191,
    "date": "2026-10-01",
-   "stale_days": 62,
+   "stale_days": 63,
    "history": 404
   },
   {
@@ -179,7 +179,7 @@
    "freq": "monthly",
    "price": 3817.5968,
    "date": "2026-10-01",
-   "stale_days": 62,
+   "stale_days": 63,
    "history": 398
   },
   {
@@ -191,7 +191,7 @@
    "freq": "monthly",
    "price": 94.3136,
    "date": "2026-10-01",
-   "stale_days": 62,
+   "stale_days": 63,
    "history": 262
   },
   {
@@ -203,7 +203,7 @@
    "freq": "monthly",
    "price": 217.4911,
    "date": "2026-10-01",
-   "stale_days": 62,
+   "stale_days": 63,
    "history": 418
   },
   {
@@ -215,7 +215,7 @@
    "freq": "monthly",
    "price": 216.9233,
    "date": "2026-10-01",
-   "stale_days": 62,
+   "stale_days": 63,
    "history": 418
   },
   {
@@ -227,7 +227,7 @@
    "freq": "monthly",
    "price": 467.0,
    "date": "2026-10-01",
-   "stale_days": 62,
+   "stale_days": 63,
    "history": 198
   },
   {
@@ -239,7 +239,7 @@
    "freq": "monthly",
    "price": 20.2186,
    "date": "2026-10-01",
-   "stale_days": 62,
+   "stale_days": 63,
    "history": 418
   },
   {
@@ -251,7 +251,7 @@
    "freq": "monthly",
    "price": 458.8316,
    "date": "2026-10-01",
-   "stale_days": 62,
+   "stale_days": 63,
    "history": 368
   },
   {
@@ -263,7 +263,7 @@
    "freq": "monthly",
    "price": 335.1427,
    "date": "2026-10-01",
-   "stale_days": 62,
+   "stale_days": 63,
    "history": 418
   },
   {
@@ -275,7 +275,7 @@
    "freq": "monthly",
    "price": 90.8227,
    "date": "2026-10-01",
-   "stale_days": 62,
+   "stale_days": 63,
    "history": 418
   },
   {
@@ -287,7 +287,7 @@
    "freq": "daily",
    "price": 18400.0,
    "date": "2026-08-21",
-   "stale_days": 103,
+   "stale_days": 104,
    "history": 1
   },
   {
@@ -299,7 +299,7 @@
    "freq": "daily",
    "price": 15300.0,
    "date": "2026-09-24",
-   "stale_days": 69,
+   "stale_days": 70,
    "history": 14
   },
   {
@@ -311,7 +311,7 @@
    "freq": "daily",
    "price": 8200.0,
    "date": "2026-10-16",
-   "stale_days": 47,
+   "stale_days": 48,
    "history": 17
   },
   {
@@ -323,7 +323,7 @@
    "freq": "daily",
    "price": 3681.0,
    "date": "2026-10-16",
-   "stale_days": 47,
+   "stale_days": 48,
    "history": 19
   },
   {
@@ -335,7 +335,7 @@
    "freq": "daily",
    "price": 2600.0,
    "date": "2026-09-22",
-   "stale_days": 71,
+   "stale_days": 72,
    "history": 1
   },
   {
@@ -347,7 +347,7 @@
    "freq": "daily",
    "price": 6855.0,
    "date": "2026-10-16",
-   "stale_days": 47,
+   "stale_days": 48,
    "history": 21
   },
   {
@@ -359,7 +359,7 @@
    "freq": "daily",
    "price": 8000.0,
    "date": "2026-10-16",
-   "stale_days": 47,
+   "stale_days": 48,
    "history": 17
   },
   {
@@ -371,7 +371,7 @@
    "freq": "daily",
    "price": 20500.0,
    "date": "2026-09-24",
-   "stale_days": 69,
+   "stale_days": 70,
    "history": 17
   },
   {
@@ -383,7 +383,7 @@
    "freq": "daily",
    "price": 10400.0,
    "date": "2026-10-16",
-   "stale_days": 47,
+   "stale_days": 48,
    "history": 14
   },
   {
@@ -395,7 +395,7 @@
    "freq": "daily",
    "price": 568.94,
    "date": "2026-10-16",
-   "stale_days": 47,
+   "stale_days": 48,
    "history": 22
   },
   {
@@ -407,7 +407,7 @@
    "freq": "daily",
    "price": 800.0,
    "date": "2026-10-16",
-   "stale_days": 47,
+   "stale_days": 48,
    "history": 3
   },
   {
@@ -419,7 +419,7 @@
    "freq": "daily",
    "price": 334.26,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 142
   },
   {
@@ -431,7 +431,7 @@
    "freq": "daily",
    "price": 39.4,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 142
   },
   {
@@ -443,7 +443,7 @@
    "freq": "daily",
    "price": 33.24,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 142
   },
   {
@@ -455,7 +455,7 @@
    "freq": "daily",
    "price": 21.45,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 142
   },
   {
@@ -467,7 +467,7 @@
    "freq": "daily",
    "price": 17.47,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 142
   },
   {
@@ -479,7 +479,7 @@
    "freq": "daily",
    "price": 11.34,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 142
   },
   {
@@ -491,7 +491,7 @@
    "freq": "daily",
    "price": 54.0,
    "date": "2023-06-14",
-   "stale_days": 1267,
+   "stale_days": 1268,
    "history": 100
   },
   {
@@ -503,7 +503,7 @@
    "freq": "daily",
    "price": 26.46,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 142
   },
   {
@@ -515,7 +515,7 @@
    "freq": "daily",
    "price": 22.44,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 142
   },
   {
@@ -527,7 +527,7 @@
    "freq": "daily",
    "price": 137.75,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 142
   },
   {
@@ -539,7 +539,7 @@
    "freq": "daily",
    "price": 52.75,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 140
   },
   {
@@ -551,7 +551,7 @@
    "freq": "daily",
    "price": 728.68,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 140
   },
   {
@@ -563,7 +563,7 @@
    "freq": "daily",
    "price": 46.825,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 140
   },
   {
@@ -575,7 +575,7 @@
    "freq": "daily",
    "price": 63.92,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 140
   },
   {
@@ -587,7 +587,7 @@
    "freq": "daily",
    "price": 89.04,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 140
   },
   {
@@ -599,7 +599,7 @@
    "freq": "daily",
    "price": 135.45,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 140
   },
   {
@@ -611,7 +611,7 @@
    "freq": "daily",
    "price": 47.985,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 140
   },
   {
@@ -623,7 +623,7 @@
    "freq": "daily",
    "price": 33.11,
    "date": "2026-11-27",
-   "stale_days": 5,
+   "stale_days": 6,
    "history": 140
   },
   {
@@ -635,7 +635,7 @@
    "freq": "daily",
    "price": 2841,
    "date": "2026-08-21",
-   "stale_days": 103,
+   "stale_days": 104,
    "history": 1
   },
   {
@@ -647,7 +647,7 @@
    "freq": "weekly",
    "price": 4526,
    "date": "2026-08-20",
-   "stale_days": 104,
+   "stale_days": 105,
    "history": 1
   }
  ]
