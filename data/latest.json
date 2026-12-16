@@ -9,9 +9,9 @@
    "unit": "USD/bbl",
    "source": "EIA via FRED",
    "freq": "daily",
-   "price": 101.36,
-   "date": "2026-12-08",
-   "stale_days": 8,
+   "price": 83.33,
+   "date": "2026-12-15",
+   "stale_days": 1,
    "history": 900
   },
   {
@@ -21,9 +21,9 @@
    "unit": "USD/bbl",
    "source": "EIA via FRED",
    "freq": "daily",
-   "price": 84.21,
-   "date": "2026-12-08",
-   "stale_days": 8,
+   "price": 77.73,
+   "date": "2026-12-15",
+   "stale_days": 1,
    "history": 900
   },
   {
@@ -33,9 +33,9 @@
    "unit": "USD/MMBtu",
    "source": "EIA via FRED",
    "freq": "daily",
-   "price": 3.09,
-   "date": "2026-12-08",
-   "stale_days": 8,
+   "price": 3.29,
+   "date": "2026-12-15",
+   "stale_days": 1,
    "history": 900
   },
   {
@@ -57,7 +57,7 @@
    "unit": "USD",
    "source": "Coinbase",
    "freq": "daily",
-   "price": 44510.45,
+   "price": 43993.66,
    "date": "2026-12-16",
    "stale_days": 0,
    "history": 462
@@ -69,7 +69,7 @@
    "unit": "USD",
    "source": "Coinbase",
    "freq": "daily",
-   "price": 1400.4,
+   "price": 1352.43,
    "date": "2026-12-16",
    "stale_days": 0,
    "history": 462
@@ -81,7 +81,7 @@
    "unit": "USD",
    "source": "Coinbase",
    "freq": "daily",
-   "price": 55.41,
+   "price": 54.04,
    "date": "2026-12-16",
    "stale_days": 0,
    "history": 462
@@ -93,9 +93,9 @@
    "unit": "index",
    "source": "CBOE via FRED",
    "freq": "daily",
-   "price": 24.61,
-   "date": "2026-12-14",
-   "stale_days": 2,
+   "price": 25.4,
+   "date": "2026-12-15",
+   "stale_days": 1,
    "history": 900
   },
   {
@@ -105,9 +105,9 @@
    "unit": "%",
    "source": "Treasury via FRED",
    "freq": "daily",
-   "price": 4.86,
-   "date": "2026-12-14",
-   "stale_days": 2,
+   "price": 4.84,
+   "date": "2026-12-15",
+   "stale_days": 1,
    "history": 900
   },
   {
@@ -309,10 +309,10 @@
    "unit": "INR/qtl",
    "source": "Agmarknet",
    "freq": "daily",
-   "price": 8200.0,
-   "date": "2026-10-16",
-   "stale_days": 61,
-   "history": 17
+   "price": 9060.0,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 18
   },
   {
    "symbol": "AGM-ONION",
@@ -321,10 +321,10 @@
    "unit": "INR/qtl",
    "source": "Agmarknet",
    "freq": "daily",
-   "price": 3681.0,
-   "date": "2026-10-16",
-   "stale_days": 61,
-   "history": 19
+   "price": 2229.0,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 20
   },
   {
    "symbol": "AGM-PADDY",
@@ -345,10 +345,10 @@
    "unit": "INR/qtl",
    "source": "Agmarknet",
    "freq": "daily",
-   "price": 6855.0,
-   "date": "2026-10-16",
-   "stale_days": 61,
-   "history": 21
+   "price": 7095.0,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 22
   },
   {
    "symbol": "AGM-GROUNDNUT",
@@ -357,10 +357,10 @@
    "unit": "INR/qtl",
    "source": "Agmarknet",
    "freq": "daily",
-   "price": 8000.0,
-   "date": "2026-10-16",
-   "stale_days": 61,
-   "history": 17
+   "price": 7725.0,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 18
   },
   {
    "symbol": "AGM-CUMIN",
@@ -369,10 +369,10 @@
    "unit": "INR/qtl",
    "source": "Agmarknet",
    "freq": "daily",
-   "price": 20500.0,
-   "date": "2026-09-24",
-   "stale_days": 83,
-   "history": 17
+   "price": 24500.0,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 18
   },
   {
    "symbol": "AGM-TUR",
@@ -381,10 +381,10 @@
    "unit": "INR/qtl",
    "source": "Agmarknet",
    "freq": "daily",
-   "price": 10400.0,
-   "date": "2026-10-16",
-   "stale_days": 61,
-   "history": 14
+   "price": 9900.0,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 15
   },
   {
    "symbol": "AGM-POTATO",
@@ -393,10 +393,10 @@
    "unit": "INR/qtl",
    "source": "Agmarknet",
    "freq": "daily",
-   "price": 568.94,
-   "date": "2026-10-16",
-   "stale_days": 61,
-   "history": 22
+   "price": 502.46,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 23
   },
   {
    "symbol": "AGM-TOMATO",
@@ -417,10 +417,10 @@
    "unit": "USD/share",
    "source": "Alpha Vantage \u00b7 proxy",
    "freq": "daily",
-   "price": 335.36,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 153
+   "price": 335.09,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 155
   },
   {
    "symbol": "P-SILVER",
@@ -429,10 +429,10 @@
    "unit": "USD/share",
    "source": "Alpha Vantage \u00b7 proxy",
    "freq": "daily",
-   "price": 37.75,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 153
+   "price": 38.25,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 155
   },
   {
    "symbol": "P-COPPER",
@@ -441,10 +441,10 @@
    "unit": "USD/share",
    "source": "Alpha Vantage \u00b7 proxy",
    "freq": "daily",
-   "price": 31.47,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 153
+   "price": 31.65,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 155
   },
   {
    "symbol": "P-WHEAT",
@@ -453,10 +453,10 @@
    "unit": "USD/share",
    "source": "Alpha Vantage \u00b7 proxy",
    "freq": "daily",
-   "price": 20.26,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 153
+   "price": 19.88,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 155
   },
   {
    "symbol": "P-CORN",
@@ -465,10 +465,10 @@
    "unit": "USD/share",
    "source": "Alpha Vantage \u00b7 proxy",
    "freq": "daily",
-   "price": 16.85,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 153
+   "price": 16.59,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 155
   },
   {
    "symbol": "P-SUGAR",
@@ -477,10 +477,10 @@
    "unit": "USD/share",
    "source": "Alpha Vantage \u00b7 proxy",
    "freq": "daily",
-   "price": 10.7,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 153
+   "price": 10.56,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 155
   },
   {
    "symbol": "P-COFFEE",
@@ -501,10 +501,10 @@
    "unit": "USD/share",
    "source": "Alpha Vantage \u00b7 proxy",
    "freq": "daily",
-   "price": 26.14,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 153
+   "price": 25.93,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 155
   },
   {
    "symbol": "P-METALS",
@@ -514,9 +514,9 @@
    "source": "Alpha Vantage \u00b7 proxy",
    "freq": "daily",
    "price": 21.53,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 153
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 155
   },
   {
    "symbol": "P-OIL",
@@ -525,10 +525,10 @@
    "unit": "USD/share",
    "source": "Alpha Vantage \u00b7 proxy",
    "freq": "daily",
-   "price": 129.57,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 153
+   "price": 132.34,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 155
   },
   {
    "symbol": "MKT-IN",
@@ -537,10 +537,10 @@
    "unit": "USD/share",
    "source": "MSCI India ETF",
    "freq": "daily",
-   "price": 53.3,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 151
+   "price": 52.8,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 153
   },
   {
    "symbol": "MKT-US",
@@ -549,10 +549,10 @@
    "unit": "USD/share",
    "source": "S&P 500 ETF",
    "freq": "daily",
-   "price": 697.43,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 151
+   "price": 696.15,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 153
   },
   {
    "symbol": "MKT-UK",
@@ -561,10 +561,10 @@
    "unit": "USD/share",
    "source": "MSCI UK ETF",
    "freq": "daily",
-   "price": 45.94,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 151
+   "price": 44.24,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 153
   },
   {
    "symbol": "MKT-EU",
@@ -573,10 +573,10 @@
    "unit": "USD/share",
    "source": "MSCI EMU ETF",
    "freq": "daily",
-   "price": 62.16,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 151
+   "price": 61.5,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 153
   },
   {
    "symbol": "MKT-JP",
@@ -585,10 +585,10 @@
    "unit": "USD/share",
    "source": "MSCI Japan ETF",
    "freq": "daily",
-   "price": 86.36,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 151
+   "price": 85.42,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 153
   },
   {
    "symbol": "MKT-KR",
@@ -597,10 +597,10 @@
    "unit": "USD/share",
    "source": "MSCI Korea ETF",
    "freq": "daily",
-   "price": 139.47,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 151
+   "price": 123.53,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 153
   },
   {
    "symbol": "MKT-CN",
@@ -609,10 +609,10 @@
    "unit": "USD/share",
    "source": "MSCI China ETF",
    "freq": "daily",
-   "price": 46.82,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 151
+   "price": 45.88,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 153
   },
   {
    "symbol": "MKT-BR",
@@ -621,10 +621,10 @@
    "unit": "USD/share",
    "source": "MSCI Brazil ETF",
    "freq": "daily",
-   "price": 29.83,
-   "date": "2026-12-14",
-   "stale_days": 2,
-   "history": 151
+   "price": 28.78,
+   "date": "2026-12-16",
+   "stale_days": 0,
+   "history": 153
   },
   {
    "symbol": "BDI",
